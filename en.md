@@ -7,7 +7,7 @@ lang: en
 
 # Privacy Policy — Until Mom Calls
 
-Effective date: {publish date} · Version 1.0
+Effective date: December 15, 2026 · Version 1.0
 
 Jo Younghoon (조영훈), an individual developer ("the developer"), who makes *Until Mom Calls: Korean Playground Party* ("the game"), handles as little personal information as possible. This page lists everything the game keeps on your device and everything it sends elsewhere.
 
