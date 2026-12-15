@@ -9,7 +9,7 @@ lang: en
 
 Effective date: December 15, 2026 · Version 1.0
 
-Jo Younghoon (조영훈), an individual developer ("the developer"), who makes *Until Mom Calls: Korean Playground Party* ("the game"), handles as little personal information as possible. This page lists everything the game keeps on your device and everything it sends elsewhere.
+Jo Yeonghun (조영훈), an individual developer ("the developer"), who makes *Until Mom Calls: Korean Playground Party* ("the game"), handles as little personal information as possible. This page lists everything the game keeps on your device and everything it sends elsewhere.
 
 ## 1. At a glance
 
@@ -107,8 +107,8 @@ The game contains no cookies or advertising trackers.
 
 ## 13. Who is responsible
 
-- Data controller: Jo Younghoon (조영훈), individual developer, not a registered business
-- Privacy officer: Jo Younghoon (조영훈), the controller
+- Data controller: Jo Yeonghun (조영훈), individual developer, not a registered business
+- Privacy officer: Jo Yeonghun (조영훈), the controller
 - Contact: koowoojo77@gmail.com
 
 ## 14. Changes
